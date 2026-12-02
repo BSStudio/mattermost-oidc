@@ -8,7 +8,7 @@ Build Mattermost locally with the OIDC module. There is no Mattermost fork — t
 
 ```bash
 # Clone upstream Mattermost at the version the patch targets
-git clone --depth 1 --branch v12.0.1 https://github.com/mattermost/mattermost.git
+git clone --depth 1 --branch v12.1.1 https://github.com/mattermost/mattermost.git
 
 # Clone the OIDC module as a sibling (not inside)
 git clone https://github.com/BSStudio/mattermost-oidc.git
@@ -16,7 +16,7 @@ git clone https://github.com/BSStudio/mattermost-oidc.git
 # Apply the OIDC patch (go.mod require/replace, main.go import,
 # user.go email-migration change, and client.go license-gate bypass)
 cd mattermost
-git apply ../mattermost-oidc/patches/mattermost-v12.0.1.patch
+git apply ../mattermost-oidc/patches/mattermost-v12.1.1.patch
 
 # (Optional) AGPL-only build: remove enterprise and strip its import
 rm -rf server/enterprise
@@ -49,8 +49,8 @@ The README's [Quick Start](../README.md#3-apply-the-patch-to-upstream-mattermost
 The `Dockerfile` at the root of this repository does the same thing inside a container: clones upstream at the version in `MM_VERSION`, applies the patch, strips the enterprise directory, and builds a Team Edition binary on Alpine.
 
 ```bash
-docker build --build-arg MM_VERSION=12.0.1 -t your-registry/mattermost-oidc:12.0.1 .
-docker push your-registry/mattermost-oidc:12.0.1
+docker build --build-arg MM_VERSION=12.1.1 -t your-registry/mattermost-oidc:12.1.1 .
+docker push your-registry/mattermost-oidc:12.1.1
 ```
 
 The image exposes `8065` and runs `mattermost server` as a non-root user.
