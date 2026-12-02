@@ -3,8 +3,8 @@ module github.com/BSStudio/mattermost-oidc
 go 1.26.10
 
 require (
-	github.com/mattermost/mattermost/server/public v0.4.5-0.20261022074641-987e57120dca
-	github.com/mattermost/mattermost/server/v8 v8.0.0-20261022074641-987e57120dca
+	github.com/mattermost/mattermost/server/public v0.5.1-0.20261130151455-e3b9a7f69af5
+	github.com/mattermost/mattermost/server/v8 v8.0.0-20261130151455-e3b9a7f69af5
 )
 
 require (
@@ -26,8 +26,8 @@ require (
 	github.com/jonboulle/clockwork v0.5.0 // indirect
 	github.com/mattermost/go-i18n v1.11.1-0.20211013152124-5c415071e404 // indirect
 	github.com/mattermost/gosaml2 v0.10.0 // indirect
-	github.com/mattermost/ldap v0.0.0-20231116144001-0f480c025956 // indirect
-	github.com/mattermost/logr/v2 v2.0.22 // indirect
+	github.com/mattermost/ldap v0.0.0-20261127163108-9606c04d9e53 // indirect
+	github.com/mattermost/logr/v2 v2.0.25 // indirect
 	github.com/mattermost/xml-roundtrip-validator v0.1.0 // indirect
 	github.com/mattn/go-colorable v0.1.15 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
@@ -58,4 +58,4 @@ require (
 
 // Both modules must come from the same commit since Mattermost doesn't publish
 // server/v8 versions and their server/public tags lag behind HEAD
-replace github.com/mattermost/mattermost/server/public => github.com/mattermost/mattermost/server/public v0.4.5-0.20261022074641-987e57120dca
+replace github.com/mattermost/mattermost/server/public => github.com/mattermost/mattermost/server/public v0.5.1-0.20261130151455-e3b9a7f69af5

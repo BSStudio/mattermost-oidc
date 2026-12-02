@@ -19,6 +19,7 @@ A generic OpenID Connect (OIDC) SSO provider for Mattermost, maintained by Budav
 
 | Mattermost | Patch                                                              | Go      |
 | ---------- | ------------------------------------------------------------------ | ------- |
+| v12.1.1    | [`mattermost-v12.1.1.patch`](patches/mattermost-v12.1.1.patch)     | 1.26.10 |
 | v12.0.1    | [`mattermost-v12.0.1.patch`](patches/mattermost-v12.0.1.patch)     | 1.26.10 |
 | v11.11.1   | [`mattermost-v11.11.1.patch`](patches/mattermost-v11.11.1.patch)   | 1.26.7  |
 | v11.10.1   | [`mattermost-v11.10.1.patch`](patches/mattermost-v11.10.1.patch)   | 1.26.7  |
@@ -55,13 +56,13 @@ go build ./...
 There is no Mattermost fork — the integration is a `git apply` against an upstream checkout. Clone it as a sibling of this repository:
 
 ```bash
-git clone --depth 1 --branch v12.0.1 https://github.com/mattermost/mattermost.git ../mattermost
+git clone --depth 1 --branch v12.1.1 https://github.com/mattermost/mattermost.git ../mattermost
 ```
 
 Apply the OIDC patch. It adds the `go.mod` `require`/`replace`, the `main.go` blank import, removes the email-user guard in `user.go`, and opens the OpenID frontend props without a license check:
 
 ```bash
-cd ../mattermost && git apply ../mattermost-oidc/patches/mattermost-v12.0.1.patch
+cd ../mattermost && git apply ../mattermost-oidc/patches/mattermost-v12.1.1.patch
 ```
 
 (Optional) For an AGPL-only build, remove the enterprise directory and strip its import:
