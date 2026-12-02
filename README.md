@@ -12,7 +12,7 @@ A generic OpenID Connect (OIDC) SSO provider for Mattermost, maintained by Budav
 
 - OIDC Discovery: authorization, token, and UserInfo endpoints resolved from `.well-known/openid-configuration`
 - Account linking: existing accounts migrate to OIDC on first login — automatic for ordinary accounts, gated for privileged ones
-- Attribute sync on each login (via Mattermost's OAuth flow)
+- Username, name and email refreshed from UserInfo on each login (via Mattermost's OAuth flow); claims-based custom attribute sync, added in Mattermost v12.1, is not supported
 - Delivered as a Go module plus a small patch against upstream Mattermost — no fork
 
 ## Compatibility
