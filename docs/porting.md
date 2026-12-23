@@ -36,7 +36,7 @@ git diff server/channels/app/user.go server/cmd/mattermost/main.go \
 git reset --hard <NEW-tag> && git apply --check ../mattermost-oidc/patches/mattermost-v<NEW>.patch
 ```
 
-Keep the previous version's patch around — older ESR lines stay supported.
+Keep the previous versions' patches around. [CONTRIBUTING.md](../CONTRIBUTING.md) covers which versions get new ones.
 
 ## Step 2 — go.work MUST include `server/public` (non-obvious, recurring)
 

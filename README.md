@@ -239,6 +239,10 @@ To remove linking entirely, revert the `server/channels/app/user.go` hunk in the
 - `GetUserFromIdToken` deliberately returns nothing, so core falls back to the authenticated UserInfo endpoint instead of trusting an unvalidated ID token.
 - HTTPS is required for OIDC endpoints in production.
 
+## Contributing
+
+We follow the latest Mattermost release and accept contributed patches for ESR versions: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
 AGPL-3.0 — see [LICENSE](LICENSE).
