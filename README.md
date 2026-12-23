@@ -25,6 +25,7 @@ A generic OpenID Connect (OIDC) SSO provider for Mattermost, maintained by Budav
 | v11.10.1   | [`mattermost-v11.10.1.patch`](patches/mattermost-v11.10.1.patch)   | 1.26.7  |
 | v11.9.0    | [`mattermost-v11.9.0.patch`](patches/mattermost-v11.9.0.patch)     | 1.26.4  |
 | v11.8.1    | [`mattermost-v11.8.1.patch`](patches/mattermost-v11.8.1.patch)     | 1.26.3  |
+| v11.7.17   | [`mattermost-v11.7.17.patch`](patches/mattermost-v11.7.17.patch)   | 1.26.10 |
 | v11.2.4    | [`mattermost-v11.2.4.patch`](patches/mattermost-v11.2.4.patch)     | 1.24.6  |
 | v11.1.3    | [`mattermost-v11.1.3.patch`](patches/mattermost-v11.1.3.patch)     | 1.24.6  |
 | v11.0.7    | [`mattermost-v11.0.7.patch`](patches/mattermost-v11.0.7.patch)     | 1.24.6  |
